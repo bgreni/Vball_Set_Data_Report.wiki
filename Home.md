@@ -1,4 +1,4 @@
-# Welcome to the Vball_Stats_Processor wiki!
+# Welcome to the Vball_Set_Data_Report wiki!
 
 ## So what is this?
 A CLI written in python for producing statistical analysis reports from set data in the format defined HERE.
