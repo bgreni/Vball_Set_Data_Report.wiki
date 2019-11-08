@@ -5,12 +5,12 @@ A CLI written in python for producing statistical analysis reports from set data
 I realize code-literate volleyball players is a slim demographic, but if you're out there, this documentation is for you.
 
 ## Table of Contents
+- Stats file formatting
+- Setup for batch processing
 - [Dependencies](https://github.com/bgreni/Vball_Stats_Processor/wiki/Dependencies#dependencies)
     - [pandas](https://github.com/bgreni/Vball_Stats_Processor/wiki/Dependencies#pandas)
     - [numpy](https://github.com/bgreni/Vball_Stats_Processor/wiki/Dependencies#numpy)
     - [matplotlib](https://github.com/bgreni/Vball_Stats_Processor/wiki/Dependencies#matplotlib)
     - [tkinter](https://github.com/bgreni/Vball_Stats_Processor/wiki/Dependencies#tkinter)
-    - [pylatex](https://github.com/bgreni/Vball_Stats_Processor/wiki/Dependencies#pylatex)
-- Setup for batch processing
-- Stats file formatting 
+    - [pylatex](https://github.com/bgreni/Vball_Stats_Processor/wiki/Dependencies#pylatex) 
 - Code documentation
