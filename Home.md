@@ -1,0 +1,11 @@
+# Welcome to the Vball_Stats_Processor wiki!
+
+## So what is this?
+A CLI written in python for producing statistical analysis reports from set data in the format defined HERE.
+I realize code-literate volleyball players is a slim demographic, but if you're out there, this documentation is for you.
+
+## Table of Contents
+- Dependencies
+- Setup for batch processing
+- Stats file formatting 
+- Code documentation
