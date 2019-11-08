@@ -1,8 +1,8 @@
 
 ## Formatting
-This is the formatting that I chose to use when creating the data tables, but do some poking around in [SetDataContainer.py](https://github.com/bgreni/Vball_Stats_Processor/blob/master/SetDataContainer.py), and [DataProcessor.py](https://github.com/bgreni/Vball_Stats_Processor/blob/master/DataProcessor.py) and you can easily change it to whatever you please in terms of symbols used to denote certain sets.
+This is the formatting that I chose to use when creating the data tables, but do some poking around in [SetDataContainer.py](https://github.com/bgreni/Vball_Set_Data_Report/blob/master/SetDataContainer.py), and [DataProcessor.py](https://github.com/bgreni/Vball_Set_Data_Report/blob/master/DataProcessor.py) and you can easily change it to whatever you please in terms of symbols used to denote certain sets.
 
-A full example data sheet can be found [here](https://github.com/bgreni/Vball_Stats_Processor/blob/master/Examples/Oct-18-vs-TWU.csv)
+A full example data sheet can be found [here](https://github.com/bgreni/Vball_Set_Data_Report/blob/master/Examples/Oct-18-vs-TWU.csv)
 
 ### Formatting that is actually enforced by the program
 #### Column names
@@ -10,7 +10,7 @@ A full example data sheet can be found [here](https://github.com/bgreni/Vball_St
 * situation: Can be from whatever set of situations you like, I use sr=serve receive, t=transition, fb=free ball
 * score: the game score in the expected format yourScore-otherScore
 * passer: just the number of the player that passed the ball
-* location: what symbols you may use to denote pass position/quality [here](https://github.com/bgreni/Vball_Stats_Processor/blob/master/Examples/Setting%20Chart%20Pass%20Legend.pdf) is how the team I wrote this for handles it
+* location: what symbols you may use to denote pass position/quality [here](https://github.com/bgreni/Vball_Set_Data_Report/blob/master/Examples/Setting%20Chart%20Pass%20Legend.pdf) is how the team I wrote this for handles it
 * choice: a set of symbols denoting the position the setter chose to set, as well as a symbol for each run denoting what the setter told the middle to run. The symbols to use are enforced by the program.
 * result: the number of the player that was set and the result of the attack, eg. "18K". Must use K=kill, C=continue and E=Error
 * rotation: an integer 1-6 denoting the rotation the team was in for that event
