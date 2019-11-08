@@ -6,6 +6,7 @@ I realize code-literate volleyball players is a slim demographic, but if you're 
 
 ## Table of Contents
 - Dependencies
+ - pandas
 - Setup for batch processing
 - Stats file formatting 
 - Code documentation
