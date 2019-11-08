@@ -6,7 +6,11 @@ I realize code-literate volleyball players is a slim demographic, but if you're 
 
 ## Table of Contents
 - [Dependencies](https://github.com/bgreni/Vball_Stats_Processor/wiki/Dependencies#dependencies)
-    - (pandas)[https://github.com/bgreni/Vball_Stats_Processor/wiki/Dependencies#pandas]
-- Setup for batch processing[
+    - [pandas](https://github.com/bgreni/Vball_Stats_Processor/wiki/Dependencies#pandas)
+    - [numpy](https://github.com/bgreni/Vball_Stats_Processor/wiki/Dependencies#numpy)
+    - [matplotlib](https://github.com/bgreni/Vball_Stats_Processor/wiki/Dependencies#matplotlib)
+    - [tkinter](https://github.com/bgreni/Vball_Stats_Processor/wiki/Dependencies#tkinter)
+    - [pylatex](https://github.com/bgreni/Vball_Stats_Processor/wiki/Dependencies#pylatex
+- Setup for batch processing
 - Stats file formatting 
 - Code documentation
