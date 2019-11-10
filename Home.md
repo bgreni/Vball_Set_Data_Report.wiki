@@ -6,7 +6,7 @@ I realize code-literate volleyball players is a slim demographic, but if you're 
 
 ## Table of Contents
 - [Data file formatting](https://github.com/bgreni/Vball_Set_Data_Report/wiki/Data-File-Formatting)
-- Setup for batch processing
+- [Setup for batch jobs](https://github.com/bgreni/Vball_Set_Data_Report/wiki/Setup-for-batch-jobs)
 - [Dependencies](https://github.com/bgreni/Vball_Set_Data_Report/wiki/Dependencies#dependencies)
     - [pandas](https://github.com/bgreni/Vball_Set_Data_Report/wiki/Dependencies#pandas)
     - [numpy](https://github.com/bgreni/Vball_Set_Data_Report/wiki/Dependencies#numpy)
