@@ -1,7 +1,7 @@
 # Welcome to the Vball_Set_Data_Report wiki!
 
 ## So what is this?
-A CLI written in python for producing statistical analysis reports from set data in the format defined HERE.
+A CLI written in python for producing statistical analysis reports from set data in the format defined [HERE](https://github.com/bgreni/Vball_Set_Data_Report/wiki/Data-File-Formatting).
 I realize code-literate volleyball players is a slim demographic, but if you're out there, this documentation is for you.
 
 ## Table of Contents
